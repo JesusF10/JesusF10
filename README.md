@@ -1,16 +1,10 @@
-<!-- Header Animado con Typing SVG -->
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=EBDBB2&center=true&vCenter=true&width=600&lines=Hey!+I'm+Jesus+Flores;Data+Scientist+Jr+%7C+Cloud+Enthusiast;Exploring+Data+%26+Building+Things" alt="Typing SVG" />
 </div>
 
-<br>
+## About Me
 
-<!-- Bio Personal -->
-<h2 align="center">About Me</h2>
-
-<p>
-    I'm a Computer Science student at the University of Sonora, passionate about data science, AI, and cloud computing. I'd love to collaborate on AI-powered products and platforms.
-</p>
+I'm a Computer Science student at the University of Sonora, passionate about data science, AI, and cloud computing. I'd love to collaborate on AI-powered products and platforms.
 
 ```python
 jesus = {
@@ -21,9 +15,6 @@ jesus = {
 }
 ```
 
-<br>
-
-<!-- Badges de Perfil -->
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesusf10)
@@ -35,10 +26,7 @@ jesus = {
 
 </div>
 
-<br>
-
-<!-- Tech Stack -->
-<h2 align="center">Tech Stack</h2>
+## Tech Stack
 
 <div align="center">
 
@@ -70,7 +58,7 @@ jesus = {
 
 ![GCP](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 
-<!-- ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) -->
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -85,13 +73,10 @@ jesus = {
 
 </div>
 
-<br>
+## Projects
 
-<h2 align="center"> Projects</h2>
+## GitHub Stats
 
-<h2 align="center"> GitHub Stats </h2>
-
-<!-- GitHub Statistics -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" />
@@ -105,8 +90,7 @@ jesus = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&radius=16&theme=github-dark&area=true&hide_border=true&color=00f0ff&line=00f0ff&point=ffffff&area_color=001a26" width="100%" />
 </div>
 
-<!-- Connect with Me -->
-<h2 align="center">Connect with Me</h2>
+## Connect with Me
 
 <div align="center">
 
@@ -119,8 +103,6 @@ jesus = {
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jss.263.fsc@gmail.com)
 
 </div>
-
-<br>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
