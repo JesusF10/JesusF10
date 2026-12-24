@@ -6,7 +6,7 @@
 <br>
 
 <!-- Bio Personal -->
-<h2 align="center">Hey! I'm Jesus Flores</h3>
+<h2 align="center">About Me</h2>
 
 <p>
     I'm a Computer Science student at the University of Sonora, passionate about data science, AI, and cloud computing. I'd love to collaborate on AI-powered products and platforms.
@@ -40,7 +40,7 @@ jesus = {
 ---
 
 <!-- Tech Stack -->
-<h2 align="center">Tech Stack</h3>
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
@@ -91,7 +91,11 @@ jesus = {
 
 ---
 
-<h2>GitHub Stats</h2>
+<h2 align="center"> Projects</h2>
+
+---
+
+<h2 align="center"> GitHub Stats </h2>
 
 <!-- GitHub Statistics -->
 <div align="center">
@@ -123,7 +127,7 @@ jesus = {
 -->
 
 <!-- Activity Graph -->
-<h3 align="center">Contribution Graph</h3>
+<h2 align="center">Contribution Graph</h2>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&theme=gruvbox&hide_border=true&area=true" />
@@ -134,7 +138,7 @@ jesus = {
 ---
 
 <!-- Connect with Me -->
-<h3 align="center">Connect with Me</h3>
+<h2 align="center">Connect with Me</h2>
 
 <div align="center">
 
