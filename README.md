@@ -34,7 +34,7 @@ currently transitioning more towards <b>data science</b> and <b>cloud computing<
 ---
 
 <!-- Tech Stack -->
-<h3 align="center">Tech Stack</h3>
+<h2 align="center">Tech Stack</h3>
 
 <div align="center">
   
@@ -82,18 +82,21 @@ currently transitioning more towards <b>data science</b> and <b>cloud computing<
 
 ---
 
+<h2>GitHub Stats</h2>
+
 <!-- GitHub Statistics -->
-<h3 align="center">GitHub Statistics</h3>
-
 <div align="center">
-  <img height="200em" src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=gruvbox&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" />
 </div>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JesusF10&layout=compact&theme=gruvbox&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
 </div>
 
-<br>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&radius=16&theme=github-dark&area=true&hide_border=true&color=00f0ff&line=00f0ff&point=ffffff&area_color=001a26" width="100%" />
+</div>
 
 ---
 
