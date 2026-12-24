@@ -37,8 +37,6 @@ jesus = {
 
 <br>
 
----
-
 <!-- Tech Stack -->
 <h2 align="center">Tech Stack</h2>
 
@@ -89,11 +87,7 @@ jesus = {
 
 <br>
 
----
-
 <h2 align="center"> Projects</h2>
-
----
 
 <h2 align="center"> GitHub Stats </h2>
 
@@ -111,32 +105,6 @@ jesus = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&radius=16&theme=github-dark&area=true&hide_border=true&color=00f0ff&line=00f0ff&point=ffffff&area_color=001a26" width="100%" />
 </div>
 
----
-
-<!-- GitHub Trophies
-<h3 align="center">GitHub Trophies</h3>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JesusF10&theme=gruvbox&no-frame=true&no-bg=true&row=1&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A" />
-</div>
-
-
-<br>
-
----
--->
-
-<!-- Activity Graph -->
-<h2 align="center">Contribution Graph</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&theme=gruvbox&hide_border=true&area=true" />
-</div>
-
-<br>
-
----
-
 <!-- Connect with Me -->
 <h2 align="center">Connect with Me</h2>
 
@@ -153,8 +121,6 @@ jesus = {
 </div>
 
 <br>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
