@@ -7,7 +7,7 @@
 I'm a Computer Science student at the University of Sonora, passionate about data science, AI, and cloud computing. I'd love to collaborate on AI-powered products and platforms.
 
 ```python
-jesus = {
+jesus: dict[str, str | Any] = {
     "role": "Jr Data Scientist| Jr AI Engineer",
     "location": "Sonora, Mexico",
     "education": "B. Science in Computer Science - GPA 95/100",
@@ -26,50 +26,17 @@ jesus = {
 
 </div>
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-#### Data Science & Analytics
+|                                                                              **Data Science & Analytics**                                                                              |                **Python Tooling**                |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------: |
+| <img src="https://skillicons.dev/icons?i=py,sklearn" alt="Python and scikit-learn" /><br>Pandas · Polars · NumPy · SciPy<br>Statsmodels · Matplotlib · Seaborn · Dask<br>Jupyter · SQL | uv · Ruff · Ty<br>Pytest · Pydantic · pre-commit |
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Polars](https://img.shields.io/badge/-Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/-Statsmodels-4051B5?style=flat-square&logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/-Seaborn-7DB0BC?style=flat-square&logo=python&logoColor=white)
-![Dask](https://img.shields.io/badge/-Dask-FDA061?style=flat-square&logo=dask&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-#### Python Tooling
-
-![uv](https://img.shields.io/badge/-uv-DE5FE9?style=flat-square&logo=astral&logoColor=white)
-![Ruff](https://img.shields.io/badge/-Ruff-FCC21B?style=flat-square&logo=ruff&logoColor=black)
-![Ty](https://img.shields.io/badge/-Ty-00ADD8?style=flat-square&logo=astral&logoColor=white)
-![Pytest](https://img.shields.io/badge/-Pytest-3572A5?style=flat-square&logo=pytest&logoColor=white)
-![Pydantic](https://img.shields.io/badge/-Pydantic-0D36A0?style=flat-square&logo=python&logoColor=white)
-![pre-commit](https://img.shields.io/badge/-pre--commit-FAB040?style=flat-square&logo=pre-commit&logoColor=black)
-
-#### Cloud & DevOps
-
-![GCP](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-#### Documentation & Web
-
-![Typst](https://img.shields.io/badge/-Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
-![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![Astro](https://img.shields.io/badge/-Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
-
-#### Tools I've used but
+|                                            **Cloud & DevOps**                                            |                                 **Documentation & Web**                                 |
+| :------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
+| <img src="https://skillicons.dev/icons?i=gcp,aws,docker,git" alt="Google Cloud, AWS, Docker, and Git" /> | <img src="https://skillicons.dev/icons?i=md,astro" alt="Markdown and Astro" /><br>Typst |
 
 </div>
 
@@ -78,12 +45,15 @@ jesus = {
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" width="100%" />
+
+</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="100%" />
 </div>
 
 <div align="center">
