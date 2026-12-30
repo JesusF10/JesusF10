@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=EBDBB2&center=true&vCenter=true&width=600&lines=Hey!+I'm+Jesus+Flores;Data+Scientist+Jr+%7C+Cloud+Enthusiast;Exploring+Data+%26+Building+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=EBDBB2&center=true&vCenter=true&width=600&lines=Hey!+I'm+Jesus+Flores;Jr+AI-Engineer+%7C+Cloud+Enthusiast;Exploring+AI+%26+Building+Things" alt="Typing SVG" />
 </div>
 
 ## About Me
@@ -8,7 +8,7 @@ I'm a Computer Science student at the University of Sonora, passionate about dat
 
 ```python
 jesus: dict[str, str | Any] = {
-    "role": "Jr Data Scientist| Jr AI Engineer",
+    "role": "Jr Data Engineer | Jr AI Engineer",
     "location": "Sonora, Mexico",
     "education": "B. Science in Computer Science - GPA 95/100",
     "focus": ["Data Science", "AI", "Cloud Computing", "LLMs", "Agents"],
