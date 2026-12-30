@@ -45,15 +45,12 @@ jesus: dict[str, str | Any] = {
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" width="100%" />
-
-</div>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JesusF10&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=JesusF10&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=00f0ff" height="165" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
 </div>
 
 <div align="center">
