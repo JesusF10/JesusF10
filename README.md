@@ -18,11 +18,9 @@ jesus: dict[str, str | Any] = {
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesusf10)
-
-<!-- [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/Jesusf263) -->
-
 [![Portfolio](https://img.shields.io/badge/-Portfolio-d79921?style=flat-square&logo=google-chrome&logoColor=white)](https://jesusflores.me)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/jesusf.10_)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jss.263.fsc@gmail.com)
 
 </div>
 
@@ -60,20 +58,6 @@ jesus: dict[str, str | Any] = {
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&radius=16&theme=github-dark&area=true&hide_border=true&color=00f0ff&line=00f0ff&point=ffffff&area_color=001a26" width="100%" />
-</div>
-
-## Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesusf10)
-
-<!-- [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Jesusf263) -->
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-d79921?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jesusflores.me)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jesusf.10_)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jss.263.fsc@gmail.com)
-
 </div>
 
 <div align="center">
