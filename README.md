@@ -42,6 +42,11 @@ jesus: dict[str, str | Any] = {
 
 ## Projects
 
+- **[soil-grain-size](https://github.com/JesusF10/soil-grain-size)** — Predicting soil grain size distributions from images. `Jupyter Notebook` · [Live](https://jesusf10.github.io/soil-grain-size/)
+- **[crop-recon-sonora](https://github.com/JesusF10/crop-recon-sonora)** — Data science for crop reconversion in the state of Sonora. `Python` · [Live](https://jesusf10.github.io/crop-recon-sonora/)
+- **[xps-data-analysis](https://github.com/JesusF10/xps-data-analysis)** — XPS spectroscopy data analysis. `Python` · [Live](https://jesusf10.github.io/xps-data-analysis/)
+- **[ai-engineering-roadmap](https://github.com/JesusF10/ai-engineering-roadmap)** — A roadmap for AI engineering. `Rust` · [Live](https://jesusf10.github.io/ai-engineering-roadmap/)
+
 ## GitHub Stats
 
 <div align="center">
