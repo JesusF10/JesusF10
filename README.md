@@ -4,14 +4,16 @@
 
 ## About Me
 
-I'm a Computer Science student at the University of Sonora, passionate about data science, AI, and cloud computing. I'd love to collaborate on AI-powered products and platforms.
+I'm a Computer Science student at the University of Sonora building data and AI systems — from image-based ML pipelines to LLM agents. Open to internships and collaborations in AI and data engineering.
 
 ```python
 jesus: dict[str, str | Any] = {
-    "role": "Jr Data Engineer | Jr AI Engineer",
+    "role": "Jr AI/Data Engineer | Cloud Enthusiast",
     "location": "Sonora, Mexico",
-    "education": "B. Science in Computer Science - GPA 95/100",
+    "education": "B.S. in Computer Science - GPA 95/100",
     "focus": ["Data Science", "AI", "Cloud Computing", "LLMs", "Agents"],
+    "currently": "Building ML pipelines for soil and agriculture datasets",
+    "learning": "LLM agents and cloud-native deployment",
 }
 ```
 
