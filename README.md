@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=EBDBB2&center=true&vCenter=true&width=600&lines=Hey!+I'm+Jesus+Flores;Jr+AI/Data+Engineer+%7C+Cloud+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=EBDBB2&center=true&vCenter=true&width=600&lines=Hey!+I'm+Jesus+Flores;Jr+AI/Data+Engineer+%7C+Cloud+Enthusiast" alt="Typing SVG" />
 </div>
 
 ## About Me
@@ -50,7 +50,7 @@ jesus: dict[str, str | Any] = {
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
+  <img src="https://streak-stats.demolab.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
 </div>
 
 <div align="center">
