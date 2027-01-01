@@ -55,5 +55,9 @@ jesus: dict[str, str | Any] = {
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JesusF10&theme=dark&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="500" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JesusF10&radius=16&theme=github-dark&area=true&hide_border=true&color=00f0ff&line=00f0ff&point=ffffff&area_color=001a26" width="100%" />
 </div>
